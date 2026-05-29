@@ -1,0 +1,495 @@
+
+------------------------
+2026.04.16 12:37:24
+incoming_raw
+Array
+(
+    [Tecn] => 1
+)
+
+------------------------
+
+------------------------
+2026.04.16 12:45:58
+incoming_raw
+Array
+(
+    [Tecn] => 2
+)
+
+------------------------
+
+------------------------
+2026.04.16 15:06:58
+incoming_raw
+Array
+(
+    [name] => Коннов Алексей Викторович
+    [mail] => konn-off@mail.ru
+    [phone] => 79521716699
+    [site] => markirovka-online.ru
+    [url] => markirovka-online.ru/kp/
+    [yclid] => 
+    [utm_source] => fxg
+    [utm_medium] => 
+    [utm_campaign] => 
+    [utm_content] => 
+    [utm_term] => 
+    [referrer_url] => 
+    [partner_id] => 123
+)
+
+------------------------
+
+------------------------
+2026.04.16 15:16:06
+incoming_raw
+Array
+(
+    [name] => Коннов Алексей Викторович
+    [mail] => konn-off@mail.ru
+    [phone] => 79521716699
+    [site] => markirovka-online.ru
+    [url] => markirovka-online.ru/kp/
+    [yclid] => 
+    [utm_source] => yandex_source_type
+    [utm_medium] => cpc
+    [utm_campaign] => campaign_name_lat_campaign_id
+    [utm_content] => gbid
+    [utm_term] => keyword_source
+    [referrer_url] => 
+    [partner_id] => 123
+)
+
+------------------------
+
+------------------------
+2026.04.16 20:24:24
+incoming_raw
+Array
+(
+    [Tecn] => 2
+)
+
+------------------------
+
+------------------------
+2026.04.16 23:45:00
+incoming_raw
+Array
+(
+    [name] => Фамилия Тест Имя Тест
+    [mail] => test@yandex.ru
+    [phone] => 79999999999
+    [site] => markirovka-online.ru
+    [url] => markirovka-online.ru/kp/
+    [yclid] => 
+    [utm_source] => yandex_source_type
+    [utm_medium] => cpc
+    [utm_campaign] => campaign_name_lat_campaign_id
+    [utm_content] => gbid
+    [utm_term] => keyword_source
+    [referrer_url] => 
+    [partner_id] => us_66652123
+)
+
+------------------------
+
+------------------------
+2026.04.24 22:17:05
+incoming_raw
+Array
+(
+    [name] => Имя
+    [mail] => test@yandex.ru
+    [phone] => 79999999999
+    [site] => markirovka-online.ru
+    [url] => markirovka-online.ru/lk_partner/
+    [yclid] => 
+    [utm_source] => 
+    [utm_medium] => 
+    [utm_campaign] => 
+    [utm_content] => 
+    [utm_term] => 
+    [referrer_url] => 
+    [partner_id] => 1
+    [koment] => Комментарий к заявке
+)
+
+------------------------
+
+------------------------
+2026.04.24 22:21:12
+incoming_raw
+Array
+(
+    [name] => Тестовая заявка
+    [mail] => test2@yandex.ru
+    [phone] => 79999999911
+    [site] => markirovka-online.ru
+    [url] => markirovka-online.ru/lk_partner/
+    [yclid] => 
+    [utm_source] => 
+    [utm_medium] => 
+    [utm_campaign] => 
+    [utm_content] => 
+    [utm_term] => 
+    [referrer_url] => 
+    [partner_id] => 1
+    [koment] => Комментарий
+)
+
+------------------------
+
+------------------------
+2026.04.27 20:22:22
+incoming_raw
+Array
+(
+    [name] => Михаил
+    [mail] => test2@yandex.ru
+    [phone] => 79185561422
+    [site] => markirovka-online.ru
+    [url] => markirovka-online.ru/lk_partner/
+    [yclid] => 
+    [utm_source] => 
+    [utm_medium] => 
+    [utm_campaign] => 
+    [utm_content] => 
+    [utm_term] => 
+    [referrer_url] => 
+    [partner_id] => 1
+    [koment] => 
+)
+
+------------------------
+
+------------------------
+2026.04.27 20:41:29
+incoming_raw
+Array
+(
+    [name] => Максим
+    [mail] => test5@yandex.ru
+    [phone] => 79185653322
+    [site] => markirovka-online.ru
+    [url] => markirovka-online.ru/lk_partner/
+    [yclid] => 
+    [utm_source] => 
+    [utm_medium] => 
+    [utm_campaign] => 
+    [utm_content] => 
+    [utm_term] => 
+    [referrer_url] => 
+    [partner_id] => 1
+    [koment] => 
+)
+
+------------------------
+
+------------------------
+2026.04.27 21:48:04
+incoming_raw
+Array
+(
+    [name] => Алешка
+    [mail] => test15@yandex.ru
+    [phone] => 79185561411
+    [site] => markirovka-online.ru
+    [url] => markirovka-online.ru/lk_partner/
+    [yclid] => 
+    [utm_source] => 
+    [utm_medium] => 
+    [utm_campaign] => 
+    [utm_content] => 
+    [utm_term] => 
+    [referrer_url] => 
+    [partner_id] => 1
+    [koment] => 
+)
+
+------------------------
+
+------------------------
+2026.04.27 22:08:35
+incoming_raw
+Array
+(
+    [name] => Галя
+    [mail] => test5@yandex.ru
+    [phone] => 79185561422
+    [site] => markirovka-online.ru
+    [url] => markirovka-online.ru/lk_partner/
+    [yclid] => 
+    [utm_source] => 
+    [utm_medium] => 
+    [utm_campaign] => 
+    [utm_content] => 
+    [utm_term] => 
+    [referrer_url] => 
+    [partner_id] => 1
+    [koment] => 
+)
+
+------------------------
+
+------------------------
+2026.04.27 22:15:54
+incoming_raw
+Array
+(
+    [name] => Валя
+    [mail] => test2@yandex.ru
+    [phone] => 79999999913
+    [site] => markirovka-online.ru
+    [url] => markirovka-online.ru/lk_partner/
+    [yclid] => 
+    [utm_source] => 
+    [utm_medium] => 
+    [utm_campaign] => 
+    [utm_content] => 
+    [utm_term] => 
+    [referrer_url] => 
+    [partner_id] => 1
+    [koment] => 
+)
+
+------------------------
+
+------------------------
+2026.04.27 22:24:38
+incoming_raw
+Array
+(
+    [name] => Света
+    [mail] => test5@yandex.ru
+    [phone] => 79185561433
+    [site] => markirovka-online.ru
+    [url] => markirovka-online.ru/lk_partner/
+    [yclid] => 
+    [utm_source] => 
+    [utm_medium] => 
+    [utm_campaign] => 
+    [utm_content] => 
+    [utm_term] => 
+    [referrer_url] => 
+    [partner_id] => 1
+    [koment] => 
+)
+
+------------------------
+
+------------------------
+2026.04.28 9:48:12
+incoming_raw
+Array
+(
+    [name] => Проверка
+    [phone] => 89554564545
+    [partner_id] => 1
+)
+
+------------------------
+
+------------------------
+2026.04.28 9:48:49
+incoming_raw
+Array
+(
+    [name] => Проверка
+    [phone] => 89554564545
+    [partner_id] => 1
+)
+
+------------------------
+
+------------------------
+2026.04.28 9:49:43
+incoming_raw
+Array
+(
+    [name] => Проверка
+    [phone] => 89554564545
+    [partner_id] => 1
+)
+
+------------------------
+
+------------------------
+2026.04.28 9:51:28
+incoming_raw
+Array
+(
+    [name] => Проверка
+    [phone] => 89554564545
+    [partner_id] => 1
+)
+
+------------------------
+
+------------------------
+2026.04.28 9:51:28
+incoming_raw
+
+------------------------
+
+------------------------
+2026.04.28 9:53:42
+incoming_raw
+Array
+(
+    [name] => Олеся
+    [mail] => test2@yandex.ru
+    [phone] => 79999999977
+    [site] => markirovka-online.ru
+    [url] => markirovka-online.ru/lk_partner/
+    [yclid] => 
+    [utm_source] => 
+    [utm_medium] => 
+    [utm_campaign] => 
+    [utm_content] => 
+    [utm_term] => 
+    [referrer_url] => 
+    [partner_id] => 1
+    [koment] => 
+)
+
+------------------------
+
+------------------------
+2026.04.28 9:53:42
+incoming_raw
+Array
+(
+    [name] => Олеся
+    [mail] => test2@yandex.ru
+    [phone] => 79999999977
+    [site] => markirovka-online.ru
+    [url] => markirovka-online.ru/lk_partner/
+    [yclid] => 
+    [utm_source] => 
+    [utm_medium] => 
+    [utm_campaign] => 
+    [utm_content] => 
+    [utm_term] => 
+    [partner_id] => 1
+    [referrer_url] => 
+    [koment] => 
+)
+
+------------------------
+
+------------------------
+2026.04.28 10:02:45
+incoming_raw
+Array
+(
+    [name] => Галя
+    [mail] => 
+    [phone] => 79185561499
+    [site] => markirovka-online.ru
+    [url] => markirovka-online.ru/lk_partner/
+    [yclid] => 
+    [utm_source] => 
+    [utm_medium] => 
+    [utm_campaign] => 
+    [utm_content] => 
+    [utm_term] => 
+    [referrer_url] => 
+    [partner_id] => 1
+    [koment] => 
+)
+
+------------------------
+
+------------------------
+2026.04.28 10:28:24
+incoming_raw
+Array
+(
+    [name] => Аглай
+    [mail] => 
+    [phone] => 79185561522
+    [site] => markirovka-online.ru
+    [url] => markirovka-online.ru/lk_partner/
+    [yclid] => 
+    [utm_source] => 
+    [utm_medium] => 
+    [utm_campaign] => 
+    [utm_content] => 
+    [utm_term] => 
+    [referrer_url] => 
+    [partner_id] => 1
+    [koment] => 
+)
+
+------------------------
+
+------------------------
+2026.04.28 15:07:14
+incoming_raw
+Array
+(
+    [name] => Макс
+    [mail] => 
+    [phone] => 79999999917
+    [site] => markirovka-online.ru
+    [url] => markirovka-online.ru/lk_partner/
+    [yclid] => 
+    [utm_source] => 
+    [utm_medium] => 
+    [utm_campaign] => 
+    [utm_content] => 
+    [utm_term] => 
+    [referrer_url] => 
+    [partner_id] => 1
+    [koment] => 
+)
+
+------------------------
+
+------------------------
+2026.04.28 15:09:00
+incoming_raw
+Array
+(
+    [name] => Марго
+    [mail] => 
+    [phone] => 79185653321
+    [site] => markirovka-online.ru
+    [url] => markirovka-online.ru/lk_partner/
+    [yclid] => 
+    [utm_source] => 
+    [utm_medium] => 
+    [utm_campaign] => 
+    [utm_content] => 
+    [utm_term] => 
+    [referrer_url] => 
+    [partner_id] => 1
+    [koment] => 
+)
+
+------------------------
+
+------------------------
+2026.04.28 21:11:21
+incoming_raw
+Array
+(
+    [name] => Имя не известно
+    [mail] => 
+    [phone] => 79999999991
+    [site] => markirovka-online.ru
+    [url] => markirovka-online.ru/lk_partner/
+    [yclid] => 
+    [utm_source] => 
+    [utm_medium] => 
+    [utm_campaign] => 
+    [utm_content] => 
+    [utm_term] => 
+    [referrer_url] => https://markirovka-online.ru/wp-admin/post.php?post=545&action=elementor
+    [partner_id] => 1
+    [koment] => 
+)
+
+------------------------
